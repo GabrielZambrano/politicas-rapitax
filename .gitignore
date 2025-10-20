@@ -1,20 +1,4 @@
-# Archivos de configuración con credenciales
-.env
-.env.local
-.env.production
-.env.staging
-
-# Archivos de configuración de Firebase
-firebase-debug.log
-.firebase/
-
-# Dependencias
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Archivos del sistema
+# Archivos de sistema
 .DS_Store
 Thumbs.db
 
@@ -24,9 +8,33 @@ Thumbs.db
 *.swp
 *.swo
 
-# Logs
-*.log
+# Archivos de Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# Archivos temporales
+# Archivos de Android/Gradle
+.gradle/
+build/
+*.apk
+*.aab
+local.properties
+
+# Archivos de caché
+.cache/
 *.tmp
 *.temp
+
+# Archivos de logs
+*.log
+
+# Archivos de configuración local
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Archivos de backup
+*.bak
+*.backup
